@@ -18,14 +18,19 @@
 </table>
 
 <p align= "center"> are you lost...? don't worry..</p>
-<br>
-</br>
-<table>
-<tr>
-<td>
-<br>
-<p align="center">$\color{#6F8FAF}{\text{LINKS:}}$</p>
-<p align="center">───〃★</p>
-<p align="center">$\color{#6F8FAF}{\text{[color my tree](https://colormytree.me/2026/01M9S515939QWT8TGKBFS0H0Z5) - feel free to leave a message :D}}$</p>
-<p align="center">$\color{#6F8FAF}{\text{[pronouns.cc]([https://colormytree.me/2026/01M9S515939QWT8TGKBFS0H0Z5](https://pronouns.cc/@Rooney_Goober)) - my pronouns.cc, has a lot more info}}$</p>
+<div align="center">
+
+<br><br>
+
+LINKS:
+
+— 〃 ★
+
+[color my tree](https://colormytree.me) - feel free to leave a message :D
+
+
+[my pronouns.cc](https://pronouns.cc/@Rooney_Goober) - has a lot more info
+
+</div>
+
 
