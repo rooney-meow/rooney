@@ -31,6 +31,8 @@ LINKS:
 
 [my pronouns.cc](https://pronouns.cc/@Rooney_Goober) - has a lot more info
 
+[ata](https://rooney-shork.atabook.org/) - sign my ata!!
+
 </div>
 
 
