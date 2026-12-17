@@ -10,7 +10,8 @@
 
 <p align="center">───〃★</p>
 <p align="center">$\color{#ADD8E6}{\text{i go randomly afk and may miss whispers and other interactions, sorry!! }}$</p>
-<p align="center">$\color{#A7C7E7}{\text{feel free to c+h, but please DO NOT copy/cover my skins or kiss me. boops are fine, they will be returned! }}$</p>
+<p align="center">$\color{#A7C7E7}{\text{feel free to c+h, but please DO NOT copy/cover my skins or kiss me. boops are fine, they will be returned!  }}$</p>
+<p align="center">$\color{#ADD8E6}{\text{i do not block/hide people often, but i will if needed }}$</p>
 <p align="center">───〃★</p>
 <br>
 </td>
