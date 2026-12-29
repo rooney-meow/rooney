@@ -28,14 +28,11 @@ LINKS:
 
 — 〃 ★
 
-[color my tree](https://colormytree.me) - feel free to leave a message :D
-
-
 [my pronouns.cc](https://pronouns.cc/@Rooney_Goober) - has a lot more info
 
 [ata](https://rooney-shork.atabook.org/) - sign my ata!!
 
-[strawpage](https://rooneymeow.straw.page)
+[strawpage](https://rooneymeow.straw.page) - more ponytown specific info
 
 </div>
 
